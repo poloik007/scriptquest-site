@@ -4246,12 +4246,16 @@ void main() {
     <ul>
       <li>Nie ma reklam ani śledzenia reklamowego.</li>
       <li>Nie sprzedajemy i nie udostępniamy danych w celach marketingowych.</li>
-      <li>Obecnie nie zbieramy statystyk użycia (analytics). Jeśli to się zmieni, zaktualizujemy tę politykę.</li>
+      <li>Nie zbieramy imienia, e-maila ani dokładnej lokalizacji do statystyk.</li>
       <li>W grze nie ma zakupów za prawdziwe pieniądze.</li>
     </ul>
 
+    <h2>Anonimowe statystyki i błędy</h2>
+    <p>Żeby poprawiać grę (np. etapy za trudne, miejsca, w których gracze rezygnują, błędy), gra wysyła do <b>PostHog</b> (serwery w UE) anonimowe zdarzenia: otwarcie gry i czas ładowania, początek i koniec gry (miasto, etap, bohater, wynik, czas), wyjście w trakcie, pojedynek, odblokowane miasto oraz błędy gry (komunikat i miejsce w kodzie). Do zdarzeń dołączamy tylko: wersję gry, platformę, język, czy gracz jest zalogowany i kraj (ze strefy czasowej). Identyfikujemy urządzenie losowym identyfikatorem — bez imienia, e-maila, adresu IP do lokalizacji i bez nagrywania ekranu. <b>Możesz to wyłączyć</b> w Ustawienia → Anonimowe statystyki.</p>
+
     <h2>Usługi, z których korzystamy</h2>
     <ul>
+      <li><b>PostHog</b> — anonimowe statystyki i błędy (serwery w UE).</li>
       <li><b>Supabase</b> — logowanie i baza danych (serwery w USA).</li>
       <li><b>Render</b> — serwer gry: konta, wyniki i pojedynki (serwery w USA).</li>
       <li><b>Google</b> — logowanie przez Google.</li>
@@ -4260,7 +4264,7 @@ void main() {
     <p>Te firmy mogą przez krótki czas przechowywać techniczne logi (np. adres IP) potrzebne do działania i bezpieczeństwa usług. Serwer gry używa adresu IP tylko do ograniczania zbyt wielu zapytań, w pamięci, bez zapisywania.</p>
 
     <h2>Na Twoim urządzeniu</h2>
-    <p>Gra zapisuje w pamięci przeglądarki: postępy, ustawienia, sesję logowania i losowy identyfikator urządzenia (do dobierania graczy w pojedynkach). Nie używamy plików cookie do reklam.</p>
+    <p>Gra zapisuje w pamięci przeglądarki: postępy, ustawienia, sesję logowania i losowy identyfikator urządzenia (do dobierania graczy w pojedynkach i do anonimowych statystyk). Nie używamy plików cookie do reklam.</p>
 
     <h2>Wiek</h2>
     <p>Gra jest przeznaczona dla osób od 13 lat. Konta nie są przeznaczone dla dzieci poniżej 13 lat.</p>
@@ -4297,12 +4301,16 @@ void main() {
     <ul>
       <li>Não há anúncios nem rastreamento para publicidade.</li>
       <li>Não vendemos nem compartilhamos dados para marketing.</li>
-      <li>Hoje não coletamos estatísticas de uso (analytics). Se isso mudar, esta política será atualizada.</li>
+      <li>Não usamos nome, e-mail nem localização exata nas estatísticas.</li>
       <li>Não há compras com dinheiro de verdade no jogo.</li>
     </ul>
 
+    <h2>Estatísticas anônimas e erros</h2>
+    <p>Para melhorar o jogo (fases difíceis demais, onde as pessoas desistem, erros), o jogo envia ao <b>PostHog</b> (servidores na União Europeia) eventos anônimos: abertura do jogo e tempo de carregamento, início e fim de partida (cidade, fase, herói, resultado, duração), saída no meio da partida, duelo, cidade liberada e os erros do jogo (mensagem e ponto do código). Junto vão só: versão do jogo, plataforma, idioma, se está logado e o país (pelo fuso horário). O aparelho é identificado por um código aleatório — sem nome, e-mail, localização pelo IP ou gravação de tela. <b>Você pode desligar</b> em Configurações → Estatísticas anônimas.</p>
+
     <h2>Serviços que usamos</h2>
     <ul>
+      <li><b>PostHog</b> — estatísticas anônimas e erros (servidores na União Europeia).</li>
       <li><b>Supabase</b> — login e banco de dados (servidores nos EUA).</li>
       <li><b>Render</b> — servidor do jogo: contas, resultados e duelos (servidores nos EUA).</li>
       <li><b>Google</b> — o login com o Google.</li>
@@ -4311,7 +4319,7 @@ void main() {
     <p>Essas empresas podem guardar por pouco tempo registros técnicos (como o endereço IP) necessários para o funcionamento e a segurança dos serviços. O servidor do jogo usa o IP só para limitar pedidos em excesso, na memória, sem gravar.</p>
 
     <h2>No seu aparelho</h2>
-    <p>O jogo guarda na memória do navegador: o progresso, as configurações, a sessão do login e um identificador aleatório do aparelho (para formar os duelos). Não usamos cookies de publicidade.</p>
+    <p>O jogo guarda na memória do navegador: o progresso, as configurações, a sessão do login e um identificador aleatório do aparelho (para formar os duelos e para as estatísticas anônimas). Não usamos cookies de publicidade.</p>
 
     <h2>Idade</h2>
     <p>O jogo é indicado para maiores de 13 anos. As contas não são destinadas a crianças menores de 13 anos.</p>
