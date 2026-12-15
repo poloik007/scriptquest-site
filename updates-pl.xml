@@ -2,140 +2,140 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Żywy List — Informacje o aktualizacjach</title>
-    <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+    <link>https://cartavivagame.com/#/atualizacoes</link>
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-pl.xml" rel="self" type="application/rss+xml"/>
     <description>Co się zmieniło w każdej wersji gry Żywy List.</description>
     <language>pl</language>
     <lastBuildDate>Mon, 07 Dec 2026 09:51:06 GMT</lastBuildDate>
     <item>
       <title>v0.10.2 — Aktualizacja przy otwieraniu</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.10.2</guid>
       <pubDate>Mon, 07 Dec 2026 09:51:06 GMT</pubDate>
       <description><![CDATA[<ul><li>Przy otwieraniu gra sprawdza, czy jest nowa wersja, i od razu w niej startuje; po aktualizacji nie trzeba już zamykać i otwierać jej ponownie</li></ul><p>Wersja 1c6724ad84</p>]]></description>
     </item>
     <item>
       <title>v0.10.1 — Poprawki</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.10.1</guid>
       <pubDate>Mon, 07 Dec 2026 09:15:05 GMT</pubDate>
       <description><![CDATA[<ul><li>Po zalogowaniu wybrany język nie wraca już do portugalskiego przy otwieraniu gry</li><li>Tesalonika: ze skórką bożonarodzeniową bohater zaczynał biec później niż ruszało tło; teraz startuje razem z nim</li></ul><p>Wersja 75c2a4cb70</p>]]></description>
     </item>
     <item>
       <title>v0.10.0 — Angielski i hiszpański</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.10.0</guid>
       <pubDate>Fri, 04 Dec 2026 14:44:04 GMT</pubDate>
       <description><![CDATA[<ul><li>Gra jest teraz w 4 językach: portugalskim, polskim, angielskim i hiszpańskim (Ustawienia → Język)</li><li>Biblia po angielsku (Douay-Rheims) i po hiszpańsku (Santa Biblia libre para el mundo), z wersetami w grze wziętymi z nich</li><li>Liczby w formacie każdego języka i automatyczne biblijne imiona po angielsku i hiszpańsku</li></ul><p>Wersja 266484fb02</p>]]></description>
     </item>
     <item>
       <title>v0.9.1 — Nowa nazwa: Żywy List</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.9.1</guid>
       <pubDate>Fri, 04 Dec 2026 12:30:48 GMT</pubDate>
       <description><![CDATA[<ul><li>Gra nazywa się teraz Żywy List, jak „list Chrystusowy” z 2 Listu do Koryntian 3,3</li><li>Ekran ładowania i zaproszenie do pojedynku z nową nazwą</li></ul><p>Wersja 889f4dbd52</p>]]></description>
     </item>
     <item>
       <title>v0.9.0 — Multiplayer według cnoty</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.9.0</guid>
       <pubDate>Fri, 04 Dec 2026 10:45:17 GMT</pubDate>
       <description><![CDATA[<ul><li>MULTIPLAYER otwiera się dla tych, którzy odblokowali wszystkie miasta</li><li>Im więcej XP, tym trudniejsze pojedynki: etapy od 8 do 100, zależnie od twojej cnoty</li><li>Grasz z graczami o podobnym XP</li><li>Kto przegra pojedynek, traci XP (połowę tego, co by zyskał; XP nie spada poniżej 0) i może spaść o poziom</li><li>Wyjście w trakcie pojedynku liczy się jako porażka</li><li>Ekran oczekiwania pokazuje XP i cnotę każdego gracza</li></ul><p>Wersja 3fc8dd060a</p>]]></description>
     </item>
     <item>
       <title>v0.8.2 — Różne cele w pojedynku</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.8.2</guid>
       <pubDate>Thu, 03 Dec 2026 20:47:19 GMT</pubDate>
       <description><![CDATA[<ul><li>Rzym w MULTIPLAYERZE: każdy pojedynek losuje jeden z 12 celów (Dwa ludy, Wielkie żniwo, Dary, Punkty, Gołębica i gałązka, Jedno ciało…), już nie zawsze szczepienie i kamienie</li><li>Tesalonika w pojedynku: bieg może mieć każde zagrożenie z etapów 2–6 (tłum, śpiący, plotki, próżniacy i burza)</li><li>Galacja w pojedynku: łamigłówki wszystkich rodzajów, także szpiedzy i 4 cele</li><li>Robot w Galacji gra lepiej w trudnych łamigłówkach</li></ul><p>Wersja 135db2702d</p>]]></description>
     </item>
     <item>
       <title>v0.8.1 — Różnorodne pojedynki i kolędy w pojedynku</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.8.1</guid>
       <pubDate>Thu, 03 Dec 2026 20:17:04 GMT</pubDate>
       <description><![CDATA[<ul><li>Przeciwko robotowi gry już się nie powtarzają: każdy robot, z którym grasz, jest nowy (Rzym, Galacja, Filippi i Tesalonika)</li><li>Filippi w pojedynku: utwór jest losowany spośród 16 z repertuaru, a w okresie Bożego Narodzenia dochodzą też kolędy</li><li>Kto gra przeciwko nagranej grze, gra ten sam utwór co rywal</li><li>Pasek XP na ekranie głównym liczy XP do następnej cnoty, tak jak w Rankingu</li><li>W Rankingu zdobyte cnoty pokazują pełny pasek</li><li>Ekran główny na stojąco: ścieżka trofeów nie przykleja się już do zasobów</li></ul><p>Wersja 554ae9a01e</p>]]></description>
     </item>
     <item>
       <title>v0.8.0 — Bohaterowie w sklepie, Ranking i kolędy</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.8.0</guid>
       <pubDate>Thu, 03 Dec 2026 11:21:35 GMT</pubDate>
       <description><![CDATA[<ul><li>Nowi bohaterowie w Sklepie: Barnaba, Tymoteusz, Pryscylla i Łukasz kosztują po 500 monet (Święty Paweł nadal za darmo; kto już grał bohaterem, zachowuje go)</li><li>Filippi: 11 nowych utworów. W grudniu pierwsze etapy grają kolędy; doszły też Ave Maria Schuberta i chorały gregoriańskie, jak Salve Regina i Tantum Ergo</li><li>MULTIPLAYER: Korynt na żywo trafia do losowania tylko wtedy, gdy więcej osób szuka gry; gdy ktoś czeka, spotkacie się</li><li>„Nowy pojedynek” na końcu gry znowu kręci ruletką i zachowuje twoją rolę</li><li>Ekran oczekiwania pokazuje cnotę z rankingu każdego gracza</li><li>W pojedynku w Filippi są zawsze 4 przyciski</li><li>Korynt: grupa z 0% odchodzi po 3 sekundach; misja znika od razu na starcie</li><li>„Poziomy” to teraz Ranking, z paskiem liczącym XP do następnej cnoty</li><li>Ekran główny z większymi licznikami i paskiem XP w kolorze twojej cnoty</li><li>Poprawki ekranów: Sklep i Ranking mieszczą się na leżącym telefonie; na stojąco rywal w pojedynku jest obok tytułu; wygrane Wyzwanie Dnia nie pokazuje już GRAJ</li></ul><p>Wersja baacc36dbf</p>]]></description>
     </item>
     <item>
       <title>v0.7.0 — Pojedynek we wszystkich miastach</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.7.0</guid>
       <pubDate>Tue, 01 Dec 2026 13:50:06 GMT</pubDate>
       <description><![CDATA[<ul><li>Rzym, Galacja, Filippi i Tesalonika wchodzą do MULTIPLAYERA: grasz przeciwko nagranej grze innej osoby, widzisz na żywo jej punkty i cele, a wynik jest od razu</li><li>Rywal przeszkadza: kamienie na planszy w Rzymie, jarzmo w Galacji, błoto na drodze w Tesalonice (tam biegnie obok)</li><li>Wyzwij znajomego linkiem, aby zagrał przeciwko twojej grze, i poproś o rewanż</li><li>Multiplayer wymaga teraz konta Google</li><li>Muzyka w tle na ekranie głównym, w Koryncie, Rzymie i Galacji</li><li>Nowy deszcz w Tesalonice, z kroplami na ekranie</li><li>Każdy nowy gracz dostaje biblijne imię</li><li>Nowe paski XP i trofeów; Nowości są teraz w Ustawienia → O grze</li></ul><p>Wersja a55fb198f2</p>]]></description>
     </item>
     <item>
       <title>v0.6.6 — Nowości w grze</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.6.6</guid>
       <pubDate>Mon, 30 Nov 2026 14:21:15 GMT</pubDate>
       <description><![CDATA[<ul><li>Nowości: zobacz, co się zmieniło w każdej wersji w Ustawienia → Nowości; czerwona kropka informuje o nowej wersji</li><li>Anonimowe statystyki, aby ulepszać grę, bez imienia i e-maila; można je wyłączyć w Ustawieniach</li><li>Polityka prywatności w Ustawienia → O grze</li><li>Konto można też usunąć na stronie, bez otwierania gry</li></ul><p>Wersja 7323d32573</p>]]></description>
     </item>
     <item>
       <title>v0.6.5 — Ranking: właściwa flaga</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.6.5</guid>
       <pubDate>Mon, 30 Nov 2026 10:53:43 GMT</pubDate>
       <description><![CDATA[<ul><li>Kraj w rankingu pochodzi teraz ze strefy czasowej telefonu (wcześniej z języka i mógł być błędny)</li><li>Kto miał złą flagę, zostanie poprawiony sam po otwarciu gry</li><li>Awatary pojawiają się w rankingu</li></ul><p>Wersja e2175259ae</p>]]></description>
     </item>
     <item>
       <title>v0.6.4 — Ranking i nowości w miastach</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.6.4</guid>
       <pubDate>Sun, 29 Nov 2026 12:28:42 GMT</pubDate>
       <description><![CDATA[<ul><li>Ranking: trofea, XP i XP tygodnia, na świecie i w Twoim kraju (menu → Ranking)</li><li>Tesalonika: czasem nadchodzi burza z deszczem, a droga zmienia się między lasem, miastem i traktem</li><li>Rzym: nowe rodzaje etapów po 7. (na czas, żniwo, specjalne i więcej)</li><li>Ustawienia: wersja gry i pola tej samej wielkości</li><li>Imiona z przekleństwami nie są przyjmowane</li></ul><p>Wersja 7eefe3b44a</p>]]></description>
     </item>
     <item>
       <title>v0.6.3 — Poprawki w Koryncie i Filippi</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.6.3</guid>
       <pubDate>Sat, 28 Nov 2026 17:48:27 GMT</pubDate>
       <description><![CDATA[<ul><li>Korynt: gra zaczyna się dopiero, gdy zniknie karta bonusu bohatera</li><li>Korynt: alarm Plotkarza i Nadętego nie zasłania już procentów grup</li><li>Filippi z telefonem w pionie: bez czarnej linii przy stopach św. Pawła</li><li>Filippi: przy zwycięstwie trzęsienie ziemi i deszcz złota zajmują cały ekran</li><li>Konta online: można rozegrać więcej gier z rzędu, a serwer ich nie odrzuca</li></ul><p>Wersja 6169c0969f</p>]]></description>
     </item>
     <item>
       <title>v0.6.2 — Poprawka kont online</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.6.2</guid>
       <pubDate>Sat, 28 Nov 2026 12:39:24 GMT</pubDate>
       <description><![CDATA[<ul><li>Szybkie zwycięstwa liczą się teraz na koncie online (wcześniej serwer je odrzucał)</li><li>Gdy serwer czegoś nie przyjmie, komunikat pokazuje powód</li></ul><p>Wersja 2feebd85cb</p>]]></description>
     </item>
     <item>
       <title>v0.6.1 — Nowe miasta za postępy</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.6.1</guid>
       <pubDate>Sat, 28 Nov 2026 11:54:29 GMT</pubDate>
       <description><![CDATA[<ul><li>Wygraj 7 pierwszych etapów w mieście, aby odblokować następne</li><li>Na mapie: kłódka przy zablokowanych miastach i ❓ przy tych, które są jeszcze przygotowywane</li><li>Zablokowane miasto pokazuje drogę i prowadzi tam, gdzie możesz grać teraz</li><li>Poprawka: po zalogowaniu gra nie zmienia już sama miasta po meczu</li><li>Poprawka: muzyka nie znika już po wyjściu z gry w Koryncie</li><li>Karta bonusu bohatera znika teraz po 3 sekundach</li></ul><p>Wersja d5907cdd30</p>]]></description>
     </item>
     <item>
       <title>v0.6.0 — Konta online</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.6.0</guid>
       <pubDate>Sat, 28 Nov 2026 08:28:23 GMT</pubDate>
       <description><![CDATA[<ul><li>Zaloguj się przez Google w Ustawienia → Konto i zapisz postępy w chmurze</li><li>Postępy z tego urządzenia trafią na konto przy pierwszym logowaniu</li><li>Po zalogowaniu mecze, sklep, prezenty i wyzwania sprawdza serwer</li><li>Pojedynek online liczy się na Twoje konto</li><li>Skrót ☁️ w Profilu pokazuje, czy jesteś połączony</li></ul><p>Wersja 94898e5269</p>]]></description>
     </item>
     <item>
       <title>v0.5.0 — Tesalonika i Galacja</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.5.0</guid>
       <pubDate>Fri, 27 Nov 2026 10:03:30 GMT</pubDate>
       <description><![CDATA[<ul><li>Tesalonika „Czuwajcie!”: nocny bieg aż do świtu, z zapaloną lampą, tłumem z tyłu, błotem, próżniakami, tablicami z plotkami i domami, które się rozświetlają, gdy bracia się budzą. Bieg przyspiesza, a bohaterowie mówią zdania z Biblii.</li><li>Galacja „Wolni!”: łamigłówka z przesuwaniem w podpoziomach (6.1, 6.2…). Przegrana? Wracasz do tej samej celi z tą samą mapą.</li><li>Karta z bonusem bohatera na początku każdej gry.</li><li>Dźwięk milknie podczas pauzy we wszystkich minigrach.</li><li>Bohaterowie wczytują się szybciej (gra jest o połowę mniejsza).</li></ul><p>Wersja e7673a2fa1</p>]]></description>
     </item>
     <item>
       <title>v0.4.0 — Filippi, Boże Narodzenie i 7 cnót</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.4.0</guid>
       <pubDate>Thu, 26 Nov 2026 09:38:55 GMT</pubDate>
       <description><![CDATA[<ul><li>Filippi: Pieśń o północy, gra rytmiczna z Pawłem i Sylasem w więzieniu, aż trzęsienie ziemi otworzy drzwi.</li><li>Psalmy, chorałowa Msza i Vivaldi; na Boże Narodzenie Adeste Fideles i Cicha noc.</li><li>Świąteczne skórki bohaterów w Sklepie, z awatarem profilu w prezencie.</li><li>Poziomy stają się 7 cnotami, od Umiarkowania do Miłości.</li><li>Nowy sklep z kategoriami, dużymi kartami i wyróżnionym przedmiotem.</li><li>Bohaterowie z ramką według klasy, rysowane awatary dla wszystkich i odnowiony święty Łukasz.</li><li>Mapa listów leży teraz na stole z epoki, z zapalonymi lampkami.</li><li>Multiplayer startuje od razu z bohaterem, którym grasz.</li><li>Portugalska Biblia w przekładzie ks. Matosa Soaresa i więcej luzu w czasie dotknięcia.</li></ul><p>Wersja 24e31fd945</p>]]></description>
     </item>
     <item>
       <title>v0.3.0 — Bohaterowie z własnymi trofeami i Wyzwania</title>
-      <link>https://poloik007.github.io/scriptquest-site/#/atualizacoes</link>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
       <guid isPermaLink="false">scriptquest-pwa-0.3.0</guid>
       <pubDate>Tue, 24 Nov 2026 17:15:20 GMT</pubDate>
       <description><![CDATA[<ul><li>Trofea należą teraz do każdego bohatera (dotychczasowe trafiły do bohatera, którym grałeś)</li><li>Klasa bohatera (Brąz, Srebro, Złoto, Platyna, Diament i Legenda) staje się ramką awatara</li><li>Nowe awatary każdego bohatera oraz Koryntu i Rzymu, odblokowywane trofeami i wygranymi wyprawami</li><li>Każdy bohater ma bonus w trybie solo: Paweł dostaje drugą szansę, Barnaba pomija pierwszy błąd, Tymoteusz ma więcej czasu, Pryscylla więcej luzu, a Łukasz dodatkowe życie</li><li>Ekran główny z GRAJ i MULTIPLAYER: w multiplayerze miasto i rola są losowane</li><li>Wyzwania: 3 misje dziennie (z jedną darmową zmianą), misje tygodnia i Wyzwanie dnia, takie samo dla wszystkich</li><li>Doświadczenie (XP) zdobywa się teraz tylko w multiplayerze</li><li>Korynt i Rzym można przejść aż do wyprawy 100</li><li>Rzym przetłumaczony na polski</li></ul><p>Wersja 3a67b1dd18</p>]]></description>
