@@ -8,8 +8,40 @@
       "es": "https://poloik007.github.io/scriptquest-pwa/updates-es.xml"
     }
   },
-  "updated": "2026-12-07T09:51:06Z",
+  "updated": "2026-12-15T18:36:05Z",
   "releases": [
+    {
+      "version": "0.10.3",
+      "build": "adc07e1401",
+      "date": "2026-12-15T18:36:05Z",
+      "source": "carta-viva-0.10.3.zip",
+      "title": {
+        "pt": "Ajustes de tela",
+        "pl": "Poprawki ekranów",
+        "en": "Screen fixes",
+        "es": "Ajustes de pantalla"
+      },
+      "items": [
+        {
+          "pt": "Multiplayer: com o celular em pé, os cards dos jogadores ficam um embaixo do outro enquanto procura adversário",
+          "pl": "Multiplayer: przy telefonie trzymanym pionowo karty graczy są jedna pod drugą podczas szukania przeciwnika",
+          "en": "Multiplayer: with the phone upright, the player cards are stacked while searching for an opponent",
+          "es": "Multijugador: con el móvil en vertical, las tarjetas de los jugadores quedan una debajo de la otra mientras se busca rival"
+        },
+        {
+          "pt": "Ranking: o cabeçalho voltou ao mesmo tamanho das outras telas",
+          "pl": "Ranking: nagłówek ma znowu taki sam rozmiar jak na innych ekranach",
+          "en": "Ranking: the header is back to the same size as on the other screens",
+          "es": "Ranking: la cabecera vuelve a tener el mismo tamaño que en las demás pantallas"
+        },
+        {
+          "pt": "A política de privacidade agora abre no site novo, cartavivagame.com",
+          "pl": "Polityka prywatności otwiera się teraz na nowej stronie, cartavivagame.com",
+          "en": "The privacy policy now opens on the new website, cartavivagame.com",
+          "es": "La política de privacidad ahora se abre en el sitio nuevo, cartavivagame.com"
+        }
+      ]
+    },
     {
       "version": "0.10.2",
       "build": "1c6724ad84",

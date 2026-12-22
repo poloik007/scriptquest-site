@@ -6,7 +6,14 @@
     <atom:link href="https://poloik007.github.io/scriptquest-pwa/updates-es.xml" rel="self" type="application/rss+xml"/>
     <description>Qué cambió en cada versión de Carta Viva.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:51:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:36:05 GMT</lastBuildDate>
+    <item>
+      <title>v0.10.3 — Ajustes de pantalla</title>
+      <link>https://cartavivagame.com/#/atualizacoes</link>
+      <guid isPermaLink="false">scriptquest-pwa-0.10.3</guid>
+      <pubDate>Tue, 15 Dec 2026 18:36:05 GMT</pubDate>
+      <description><![CDATA[<ul><li>Multijugador: con el móvil en vertical, las tarjetas de los jugadores quedan una debajo de la otra mientras se busca rival</li><li>Ranking: la cabecera vuelve a tener el mismo tamaño que en las demás pantallas</li><li>La política de privacidad ahora se abre en el sitio nuevo, cartavivagame.com</li></ul><p>Versión adc07e1401</p>]]></description>
+    </item>
     <item>
       <title>v0.10.2 — Actualización al abrir</title>
       <link>https://cartavivagame.com/#/atualizacoes</link>
